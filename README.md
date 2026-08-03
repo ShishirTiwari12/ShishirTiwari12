@@ -51,7 +51,7 @@ Backend-focused developer passionate about building reliable web applications an
 
 # 🚀 Featured Projects
 
-## 🏋️ <a href="github.com/ShishirTiwari12/FitQuest">FitQuest </a> — AI-Powered Fitness Platform
+## 🏋️ <a href="https://github.com/ShishirTiwari12/FitQuest">FitQuest </a> — AI-Powered Fitness Platform
 
 A full-stack fitness platform that generates personalized workout and diet plans while providing expert consultations, community interaction, fitness challenges, and an integrated marketplace.
 
@@ -68,7 +68,7 @@ A full-stack fitness platform that generates personalized workout and diet plans
 
 ---
 
-## 👕 <a href="github.com/ShishirTiwari12/classicloset">ClassicCloset </a>— Full-Stack E-commerce Platform
+## 👕 <a href="https://github.com/ShishirTiwari12/ClassicCloset">ClassicCloset </a>— Full-Stack E-commerce Platform
 
 A full-stack fashion e-commerce application supporting secure authentication, product management, shopping, and online payments.
 
